@@ -1,11 +1,7 @@
-a=int(input("la valeur de a est:"))
-b=int(input("la valeur de b est:"))
-if b > a:
-    a = b
-b=int(input("Entier 3 : "))
-if b > a:
-    a = b
-b=int(input("Entier 4 : "))
-if b > a:
-    a = b
-print("le plus grand est :",a)
+ch = input("taper une chaine : ")
+c = input("taper un caractere : ")
+s = 0          
+for i in ch :
+    if c == i :
+     s=s+1
+print("c=",s) 

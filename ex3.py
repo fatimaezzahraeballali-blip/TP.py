@@ -1,5 +1,5 @@
-x=int(input("la valeur de x est:"))
-if x<0 :
-    print("x=",-x)
-else :
-    print("x=",x)
+N = input("taper la valeur de N :")
+i=0
+for c in N:
+    i=i+1
+print("le nombre de chiffres est :",i)

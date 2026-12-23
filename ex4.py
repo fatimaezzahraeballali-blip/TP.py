@@ -1,5 +1,10 @@
-a=int(input("taper l'age du persoone"))
-if a>=18 :
-  print ("c'est un personne majeure")
+n = int(input("taper n : "))
+s = 0
+for i in range(1,n):
+    if n%i==0 :
+     s=s+i
+if s==n :
+   print("nombre parfait")
 else :
-  print ("c'est un personne minneur")
+   print("nombre non parfait")
+

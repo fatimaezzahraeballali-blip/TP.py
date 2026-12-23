@@ -1,7 +1,8 @@
-c = input("Entrez un caractére : ")
-if 'A' <= c <= 'Z':
-    print("Lettre majuscule")
-elif "a" <= c <= 'z':
-    print("Lettre minuscule")
-else:
-    print("Autre caractére")
+ch=input("taper une chaine :")
+iv= ""
+for c in ch :
+   iv=iv+c
+if iv==ch : 
+   print("c'est un palindrom")
+else :
+   print("ce n'est pas un palindrome")

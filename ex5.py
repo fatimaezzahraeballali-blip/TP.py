@@ -1,5 +1,4 @@
-n=float(input("taper la valeur de la note numérique"))
-if n>=0 and n<=20:
-    print("n appartient à cet intervalle")
-else:
-    print("n n'appartient pas à cet intervalle")
+n=int(input("taper un nombre entier : "))
+for i in range(1,11):
+    r=n*i
+    print(n,"*",i,"=",r)

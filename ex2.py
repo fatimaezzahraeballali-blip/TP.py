@@ -1,5 +1,6 @@
-a=int(input("a="))
-if a%2==0 :
-    print("le nombre est pair")
-else :
-    print("le nombre est impair")
+N = int(input("taper la valeur de N : "))
+X = int(input("taper la valeur de X : "))
+p = 1
+for i in range(1,N+1):
+    p=p*X
+print("la valeur de X^N ",p)
