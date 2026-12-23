@@ -1,2 +1,5 @@
-a= int(input("saisir la valeur de a "))
-print("la valeur de a est ",a)
+a=int(input("taper l'age du persoone"))
+if a>=18 :
+  print ("c'est un personne majeure")
+else :
+  print ("c'est un personne minneur")

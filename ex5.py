@@ -1,2 +1,5 @@
-v= input("saisir la ville de residence ")
-print("vous habitez a :",v)
+n=float(input("taper la valeur de la note numérique"))
+if n>=0 and n<=20:
+    print("n appartient à cet intervalle")
+else:
+    print("n n'appartient pas à cet intervalle")

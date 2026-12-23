@@ -1,4 +1,11 @@
-x= int(input("saisir la valeur de x "))
-y= int(input("saisir la valeur de y "))
-somme = x + y 
-print("la somme de " ,x, "et" ,y, "est" , x+y) 
+a=int(input("la valeur de a est:"))
+b=int(input("la valeur de b est:"))
+if b > a:
+    a = b
+b=int(input("Entier 3 : "))
+if b > a:
+    a = b
+b=int(input("Entier 4 : "))
+if b > a:
+    a = b
+print("le plus grand est :",a)

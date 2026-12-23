@@ -1,3 +1,5 @@
-Celsuis=float(input("Taper une temperature en degres Celsius : "))
-Fahrenheit=9/5*Celsuis+32
-print("La temperature en degres Fahrenheit est : ",Fahrenheit)
+c=input("entrer une lettre")
+if c.lower() in "aeiouy":
+    print("il s'agit d'un voyelle")
+else:
+    print("il s'agit d'un consonne")
