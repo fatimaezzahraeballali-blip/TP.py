@@ -1,0 +1,27 @@
+
+patient = {"nom": "Ahmed", "age": 25, "groupe_sanguin": "O+", "poids": 70.5, "taille": 1.75}
+
+# 1 et 2. Afficher le dictionnaire et le nom (déjà vu f la page li 9bel)
+print("Patient :", patient)
+print("Nom :", patient["nom"])
+# 3. Afficher son âge
+print("Age :", patient["age"])
+# 4. Afficher son groupe sanguin
+print("Groupe sanguin :", patient["groupe_sanguin"])
+# 5. Modifier son poids à 72.0
+patient["poids"] = 72.0
+print("Apres modification poids :", patient)
+# 6. Ajouter une clé "sexe" avec la valeur "M"
+patient["sexe"] = "M"
+print("Apres ajout sexe :", patient)
+# 7. Supprimer la clé "taille"
+del patient["taille"]
+print(" Apres suppression taille :", patient)
+# 8. Afficher toutes les clés
+print("Les cles :", patient.keys())
+# 9. Afficher toutes les valeurs
+print("Les valeurs :", patient.values())
+# 10. Parcourir le dictionnaire avec une boucle for
+print("Parcours :")
+for cle, valeur in patient.items():
+    print(cle, ":", valeur)

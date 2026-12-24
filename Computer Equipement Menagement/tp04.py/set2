@@ -1,0 +1,13 @@
+
+ID = ["EQ001", "EQ002", "EQ003", "EQ002", "EQ004", "EQ001", "EQ005", "EQ003"]
+ensemble_ID = set(ID)
+print("Ensemble :", ensemble_ID)
+print("Uniques :", ensemble_ID)
+print("Nombre uniques :", len(ensemble_ID))
+
+print("Liste :", len(ID), " / Ensemble :", len(ensemble_ID))
+print(" Il y a des doublons, hit la liste fiha 8 w l'ensemble fih ghir 5")
+print(" Qui se repetent :")
+for i in ensemble_ID:
+    if ID.count(i) > 1:
+        print(i, ID.count(i), "fois")

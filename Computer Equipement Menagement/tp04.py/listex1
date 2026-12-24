@@ -1,0 +1,17 @@
+t=[36.8,37.1,37.5,38.2,37.9,37.4]
+print(" la liste est:",t)
+print(t[0])
+print(t[-1])
+print(t[2])
+t.append(37.2)
+print(t)
+t[1]=37.0
+t.remove(38.2)
+print(t)
+print(len(t))
+m=sum(t)/len(t)
+print(max(t))
+print(min(t))
+for i in t:
+    if i>37.5:
+        print(t)

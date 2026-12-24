@@ -1,0 +1,14 @@
+# Exercice 1
+service_A = {"P001", "P002", "P003", "P004", "P005"}
+service_B = {"P003", "P004", "P006", "P007"}
+print("Service A :", service_A)
+print("Service B :", service_B)
+communs = service_A.intersection(service_B)
+print("Les deux services :", communs)
+uniquement_A = service_A.difference(service_B)
+print("Uniquement A :", uniquement_A)
+uniquement_B = service_B.difference(service_A)
+print("Uniquement B :", uniquement_B)
+tous = service_A.union(service_B)
+print("Tous les patients :", tous)
+print("Nombre total distincts :", len(tous))

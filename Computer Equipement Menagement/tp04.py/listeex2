@@ -1,0 +1,17 @@
+f=[72,75,80,78,85,90,76,82]
+print(f)
+f.append(81)
+print(f)
+f.sort()
+print(f)
+f.sort(reverse=True)
+print(f)
+print("90 existe:", 90 in f)
+print(f.count(80))
+sup_80=[]
+for i in f:
+    if i>80:
+        sup_80.append(i)
+print(sup_80)
+m=sum(f)/len(f)
+print(m)

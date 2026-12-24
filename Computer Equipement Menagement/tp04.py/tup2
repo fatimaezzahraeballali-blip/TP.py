@@ -1,0 +1,12 @@
+resultat=("ECG001","PatientA",78,"Normal")
+identifiant, nom , frequence ,resultat_ecg= resultat
+print("identifiant est:", identifiant)
+print("nom est:",nom)
+print("frequence est :", frequence)
+print("resultat_ecg est :",resultat_ecg)
+frequence, resultat_ecg=resultat_ecg, frequence
+print("resultat apres echange est :"," frequence:", resultat_ecg,"resultat_ecg:",frequence)
+nouveau_tuple=(identifiant,frequence,resultat_ecg)
+date_mesure= ("18-12-2026",)
+nouveau_tuple2= nouveau_tuple+date_mesure
+print("nouveau_tuple2:", nouveau_tuple2)

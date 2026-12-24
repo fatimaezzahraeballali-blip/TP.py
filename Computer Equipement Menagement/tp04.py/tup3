@@ -1,0 +1,16 @@
+app1=(72,75,78,80)
+app2=(74,76,79,82)
+toutes_mesures=app1+app2
+print("toutes_mesures:",toutes_mesures)
+print("app1:",app1)
+print("app2:",app2)
+m1=sum(app1)/len(app1)
+m2=sum(app2)/len(app2)
+print("m1 de app1:",m1)
+print("m2 de app2:",m2)
+if m1>m2:
+    print("m1 est de plus elvee moyenne ")
+elif m2>m1:
+    print("m2 est de plus elvee moyenne ")
+else: 
+    print("les deux mesures ont ls meme moyenne")

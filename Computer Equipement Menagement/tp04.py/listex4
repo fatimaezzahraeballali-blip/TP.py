@@ -1,0 +1,15 @@
+
+patient_A = [36.8, 37.2, 37.0, 36.9]
+patient_B = [37.1, 38.0, 37.5, 37.3]
+toutes = patient_A + patient_B
+print("Fusion :", toutes)
+moyenne = sum(toutes) / len(toutes)
+print("Moyenne :", moyenne)
+print("Max :", max(toutes))
+print("Min :", min(toutes))
+print("Superieures a 37.5 :")
+for m in toutes:
+    if m > 37.5:
+        print(m)
+triee = sorted(toutes)
+print("Triee :", triee)

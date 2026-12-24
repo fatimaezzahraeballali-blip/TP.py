@@ -1,0 +1,11 @@
+patient=("P001","Ahmed",25,1.75,70.5)
+print(patient)
+print(patient[0])
+print("nom est :", patient[1])
+print("age est:", patient[2])
+print("la taille est:",patient[3])
+print("le poids est:",patient[4])
+print(len(patient))
+print("Ahmed existe? :", "Ahmed" in patient)
+
+

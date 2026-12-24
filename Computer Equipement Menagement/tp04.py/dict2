@@ -1,0 +1,27 @@
+# Exercice 2
+equipements = {"ECG001": "Fonctionnel", "IRM001": "En maintenance", "SCN001": "Fonctionnel", "ECH001": "Hors service"}
+
+print(equipements)
+print("Etat IRM001 :", equipements["IRM001"])
+
+equipements["DEF001"] = "Fonctionnel"
+print(equipements)
+
+equipements["ECH001"] = "En maintenance"
+print(equipements)
+
+del equipements["SCN001"]
+print(equipements)
+
+print("Fonctionnels :")
+for cle, valeur in equipements.items():
+    if valeur == "Fonctionnel":
+        print(cle)
+
+print(" Nombre total :", len(equipements))
+
+nb_fonctionnels = 0
+for valeur in equipements.values():
+    if valeur == "Fonctionnel":
+        nb_fonctionnels += 1
+print("8. Nombre fonctionnels :", nb_fonctionnels)

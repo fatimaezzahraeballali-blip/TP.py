@@ -1,0 +1,16 @@
+# Exercice 3
+equip = ["ECG", "IRM", "Scanner", "Echographe", "Moniteur multiparametrique"]
+print(equip)
+equip.append("Defibrillateur")
+print(equip)
+equip.remove("Scanner")
+print(equip)
+print("ECG existe ?", "ECG" in equip)
+print("5. Plus de 8 caracteres :")
+for e in equip:
+    if len(e) > 8:
+        print(e)
+print("Nombre total :", len(equip))
+nouvelle_liste = equip.copy()
+print("Liste 1 :", equip)
+print("Liste 2 :", nouvelle_liste)
