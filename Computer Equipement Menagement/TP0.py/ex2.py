@@ -1,0 +1,6 @@
+A=int(input("nombre de bases A : "))
+T=int(input("nombre de bases T : "))
+G=int(input("nombre de bases G : "))
+C=int(input("nombre de bases C : "))
+masse=(A*313)+(T*304)+(G*329)+(C*289)
+print("la masse molaire de la sequence est :",masse)
